@@ -123,4 +123,4 @@ Revenue
 ●	Continue balanced payer-mix strategy; no single insurance category exceeds 26% of revenue, which limits reimbursement-policy risk.
 
 Methodology Note
-Figures are computed directly from the 2,500-row admission-level dataset underlying the accompanying Power BI dashboard (hospital_ops_dashboard). Bed occupancy = total patient-days ÷ (150 beds × 730 days). Readmission rate reflects the ra flag among all admissions. Doctor-level breakdown applies a minimum sample size of 20 cases to avoid small-sample distortion; readmission rate by doctor may reflect case-mix differences and should be read as a screening signal, not a definitive quality score.
+Figures are computed directly from the 2,500-row admission-level dataset underlying the accompanying dashboard (hospital_ops_dashboard). Bed occupancy = total patient-days ÷ (150 beds × 730 days). Readmission rate reflects the ra flag among all admissions. Doctor-level breakdown applies a minimum sample size of 20 cases to avoid small-sample distortion; readmission rate by doctor may reflect case-mix differences and should be read as a screening signal, not a definitive quality score.
