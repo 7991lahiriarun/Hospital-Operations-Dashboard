@@ -1,7 +1,7 @@
 # Hospital-Operations-Dashboard
 
-HEALTHCARE · HOSPITAL OPERATIONS ANALYTICS
-Hospital Operations Report
+HEALTHCARE HOSPITAL OPERATIONS ANALYTICS
+Hospital Operations Report.
 Admissions, Length of Stay, Readmissions & Revenue Analysis
 2,500 admissions · Jan 2024 – Dec 2025
 8 departments · 150 beds · 40 attending doctors
